@@ -1,0 +1,56 @@
+# 🧠 ملفات النظام العامة
+Thumbs.db
+*.bak
+*.tmp
+*.log
+
+# 💻 مجلدات ومخرجات C++ Builder
+__history/
+__recovery/
+__published/
+__debug/
+Win32/
+Win64/
+*.obj
+*.pch
+*.tds
+*.~*
+*.#*
+
+# ⚙️ ملفات مؤقتة من IDE
+*.identcache
+*.local
+*.stat
+*.dcu
+*.dcp
+*.cfg
+*.bpl
+*.bpi
+*.lib
+*.ilc
+*.ild
+*.ilf
+*.map
+*.hpp
+
+# 🔹 ملفات التكوين الشخصية للمطور
+*.user
+*.tvsconfig
+*.groupproj.local
+
+# 🧱 ملفات Build
+*.exe
+*.dll
+*.dsk
+*.bak
+*.o
+*.a
+
+# 📦 ملفات النسخ الاحتياطي أو الحفظ التلقائي
+Backup/
+*.old
+
+# 🧩 ملفات خاصة بـ Git نفسه
+.DS_Store
+.idea/
+.vscode/
